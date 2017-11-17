@@ -1,11 +1,20 @@
 # Notice
 이 문서는 library 사용이 아닌 개발 과정에 필요한 정보를 위해 만들어졌습니다.
 
+* [Link](#link)
 * [Logic](#logic)
 * [View](#view)
+
 <br>
 
 > 문서 편집에 어려움이 있을 경우 [markdown 사용법](https://gist.github.com/ihoneymon/652be052a0727ad59601)을 참고해주세요.
+
+# Link
+* [easelJS document](https://createjs.com/docs/easeljs/classes/SpriteSheet.html)
+* [GitHub Gist](https://gist.github.com)
+* [google javascript coding convention](https://google.github.io/styleguide/javascriptguide.xml)
+* [open tutorials html class](https://opentutorials.org/course/1688/9340)
+* [open tutorials OOP class](https://opentutorials.org/course/743/6584)
 
 # Logic
 
