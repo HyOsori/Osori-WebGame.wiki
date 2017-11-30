@@ -13,6 +13,7 @@
 * [easelJS document](https://createjs.com/docs/easeljs/classes/SpriteSheet.html)
 * [GitHub Gist](https://gist.github.com)
 * [google javascript coding convention](https://google.github.io/styleguide/javascriptguide.xml)
+* [google html/css coding convention](https://google.github.io/styleguide/htmlcssguide.html#HTML_Style_Rules)
 * [open tutorials html class](https://opentutorials.org/course/1688/9340)
 * [open tutorials OOP class](https://opentutorials.org/course/743/6584)
 
